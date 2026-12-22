@@ -1,0 +1,8 @@
+{
+  "id": "welcome-1-2",
+  "enabled": true,
+  "title": "Selamat datang di Lucweb v1.2",
+  "message": "Terima kasih sudah mencoba Lucweb. Gunakan sidebar untuk fitur cepat dan penghemat RAM.",
+  "button_label": "Kunjungi Situs",
+  "button_url": "https://lucweb.github.io"
+}
